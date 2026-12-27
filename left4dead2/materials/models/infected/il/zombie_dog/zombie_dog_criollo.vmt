@@ -1,0 +1,30 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/infected/il/zombie_dog/zombie_dog_criollo_color"
+	"$bumpmap" "models/infected/il/zombie_dog/zombie_dog_criollo_normal"
+	"$halflambert" "0"
+	"$diffuseexp" "1"
+	"$ambientocclusion" "1"
+	"$allowdiffusemodulation" "0"
+
+	"$phong" "1"
+	"$phongboost" "0.35"
+	"$phongexponent" "12"
+	"$phongtint" "[0.88 0.86 0.84]"
+	"$phongfresnelranges" "[0.06 0.30 0.85]"
+
+	"$detail" "models/infected/common/l4d2/ci_burning"
+	"$seamless_detail" "1"
+	"$seamless_scale" ".005"
+	"$detailscale" "4"
+	"$detailblendfactor" "0"
+	"$detailblendmode" "2"
+	"$bbqamount" "1"
+	"$burnlevel" "0"
+	"Proxies"
+	{
+		"BBQLevel" { "resultVar" "$bbqamount" }
+		"BurnLevel" { "resultVar" "$burnlevel" }
+		"Equals" { "srcVar1" "$burnlevel" "resultVar" "$detailblendfactor" }
+	}
+}
